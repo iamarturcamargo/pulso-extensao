@@ -11,7 +11,8 @@
 .partes-card-header .partes-card-titulo { flex: 1; cursor: pointer; }
 .partes-card.collapsed > .partes-card-header { margin-bottom: 0; }
 .partes-card.collapsed > .partes-grid,
-.partes-card.collapsed > .partes-subgrupos { display: none; }
+.partes-card.collapsed > .partes-subgrupos,
+.partes-card.collapsed > .partes-representacao { display: none; }
 .partes-card.collapsed > .partes-card-header .chevron-btn { transform: rotate(-90deg); }
 .partes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px 10px; }
 .partes-campo { min-width: 0; padding: 5px 6px; border-radius: var(--radius-xs); }
@@ -146,3 +147,44 @@
 
 .partes-card, .partes-grid, .partes-subgrupos, .partes-campo { overflow: visible; }
 .partes-campo:focus-within { position: relative; z-index: 41; }
+
+ 
+
+
+
+.partes-card-advogado { border-left: 3px solid var(--accent-tint); }
+.partes-advogado-acoes { display: flex; align-items: center; gap: 6px; margin-left: 6px; }
+
+.partes-advogados-barra {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px;
+}
+.partes-advogados-rotulo { font-size: 10.5px; color: var(--muted); white-space: nowrap; }
+.partes-advogados-oab {
+  flex: 0 1 120px; min-width: 90px; font: inherit; font-size: 11.5px;
+  padding: 3px 6px; border-radius: var(--radius-xs);
+  border: 1px solid var(--border); background: var(--surface); color: var(--fg);
+}
+.partes-advogados-oab:focus { outline: none; border-color: var(--accent); }
+
+
+
+.partes-advogados-resultado { flex-basis: 100%; }
+.partes-advogados-lista { display: flex; flex-direction: column; gap: 3px; margin-top: 4px; }
+.partes-advogados-achado {
+  font: inherit; font-size: 11.5px; text-align: left; cursor: pointer;
+  padding: 4px 8px; border-radius: var(--radius-xs);
+  border: 1px solid var(--border); background: var(--surface); color: var(--fg);
+}
+.partes-advogados-achado:hover { border-color: var(--accent); background: var(--accent-tint); }
+
+ 
+
+
+
+
+
+.partes-representacao { display: flex; flex-direction: column; gap: 6px; }
+.partes-representacao-seletor { max-width: 320px; }
+.partes-representacao .partes-advogados-barra {
+  margin: 4px 0 0; padding-top: 8px; border-top: 1px dashed var(--border-2);
+}
